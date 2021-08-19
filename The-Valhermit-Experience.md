@@ -17,8 +17,8 @@ In order to replace the disabled vanilla difficulty spawners, mob spawns now inc
 ### _New Spawn Events_
 In order to replace the disabled base raids, I have implemented non-base-centric spawn events that may challenge the player but are primarily meant to make the world feel more alive. These spawn events are essentially vanilla raid mechanics put to a different using Custom Raids.
 * A "..." and a red circle on the maps designates that a spawn event is ongoing.
-* Many spawn events will trigger without cooresponding mob spawns. These "false positive" events are normal as a balanced is achieved between spawn events happening more frequently than vanilla while mobs actually spawning during an event happen less frequently.
-* The spawning of mobs during events is based upon numerous factors including: biome, nearby biome, time of day, weather, distance from center, noise created by the player, and items carried by the player. As such, learning the specific triggers gives players gameplay options. The spawn events themselves are also based on similar factors but fall less within a player's control.
+* Many spawn events will trigger without cooresponding mob spawns. These "false positive" events are normal as a balanced is achieved between loosely-conditioned spawn events and strictly-conditioned mob spawns.
+* The spawning of mobs during events is based upon numerous factors including: biome, nearby biome, time of day, weather, distance from center, noise created by the player, and items carried by the player. As such, learning the specific triggers gives players some gameplay options. The spawn events themselves are also based on similar factors but largely fall outside of a player's control.
 ### _Drops and Respawns_
 Generally speaking, item drops from mobs have been tweaked to be percentage based and not guaranteed. 
 
