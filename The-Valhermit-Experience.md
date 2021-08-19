@@ -1,0 +1,1 @@
+This is a guide to the changes that have been made on the Valhermit servers.
