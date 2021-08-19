@@ -22,6 +22,10 @@ In order to replace the disabled base raids, I have implemented non-base-centric
 * Spawn events are timed and do _not_ require the player to remain in the event area.
 ### _Drops and Respawns_
 Generally speaking, item drops from mobs have been tweaked away from guaranteed drops and towards percentage-based drops. Trophies are limited to higher level mobs (excluding deer) and higher level mobs are more likely to drop loot. Every ore can now drop from mobs, but at a rate that still requires mining. Additionally, interior locations like crypts and burial chambers will reset and respawn both mobs and loot.
+* Creature Level and Loot Control
+* Spawn That
+* Drop That
+* Custom Raids
 
 # Obligatory Mods
 A few of the mods from the required installation pack are truly required/obligatory in the sense of effecting gameplay. These mods include:
@@ -34,7 +38,7 @@ A few of the mods from the required installation pack are truly required/obligat
 # Preference Mods
 While still being required installation, the following mods add content or gameplay options that a player must actively pursue during their gameplay. As such, a player need not utilize their mechanics if that is preferred.
 * Seed Totem
-* Rune Magic
+* Rune Magic (only available from the Nexus)
 * PlanBuild
 * JotunnBackpacks
 
@@ -42,4 +46,7 @@ While still being required installation, the following mods add content or gamep
 * Speedy Paths
 * Quick Connect
 * Configuration Manager
+* Custom Sails
+* Valheim Picture Frame
+* Server Messages
 * Required libraries and frameworks
