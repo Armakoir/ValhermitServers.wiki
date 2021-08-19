@@ -10,9 +10,9 @@ With the Valhermit Servers, I try to maintain a gameplay experience that maintai
 
 # Difficulty Mods
 Difficulty scaling in vanilla Valheim is designed for solo-client play or multiplayer co-op play, but _not_ the middle ground wherein solo players progress in a multiplayer world. For example, a single player killing any boss will unlock more difficult base raids and world spawns for everyone playing in that world. Therefore...
-### Disabled Raids and Spawners
+### _Disabled Raids and Spawners_
 All of the vanilla base raids have been disabled regardless of boss progression. Also, all of the additional world spawns based upon boss progression have been disabled. These changes allow for true solo progression in a multiplayer world.
-### Distanced Based Scaling
+### _Distanced Based Scaling_
 ### New Spawn Events
 ### Drops and Respawns
 
