@@ -39,3 +39,7 @@ While still being required installation, the following mods add content or gamep
 * JotunnBackpacks
 
 # Other Mods
+* Speedy Paths
+* Quick Connect
+* Configuration Manager
+* Required libraries and frameworks
