@@ -25,10 +25,10 @@ Generally speaking, item drops from mobs have been tweaked away from guaranteed 
 
 # Obligatory Mods
 A few of the mods from the required installation pack are truly required/obligatory in the sense of effecting gameplay. These mods include:
-* ServerSide Characters. This mod forces a "fresh start" as players must create a new character on their chosen server. Characters are also saved on the server and exchanging materials and items between worlds will not be possible.
-* Terraheim. This mod gives more options for armor upgrades as a player progresses through the biomes. It also adds some new weapons to the game.
-* Better Wards. Adds multiplayer and quality of life functionalities to the vanilla ward.
-* Better Trader. Allows the buying and selling of most items in the game after that item has been unlocked and serves as an alternative way to acquire resources.
+* ServerSide Characters forces a "fresh start" as players must create a new character on their chosen server. Characters are also saved on the server and exchanging materials and items between worlds will not be possible.
+* Terraheim gives more options for armor upgrades as a player progresses through the biomes. It also adds some new weapons to the game.
+* Better Wards adds multiplayer and quality of life functionalities to the vanilla ward.
+* Better Trader allows the buying and selling of most items in the game after that item has been unlocked and serves as an alternative way to acquire resources.
 
 # Preference Mods
 While still being required installation, the following mods add content or gameplay options that a player must actively pursue during their gameplay. As such, a player need not utilize their mechanics if that is preferred.
