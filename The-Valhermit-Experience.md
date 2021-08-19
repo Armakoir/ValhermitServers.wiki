@@ -20,7 +20,7 @@ All of the vanilla base raids have been disabled regardless of boss progression.
 In order to replace the disabled vanilla difficulty spawners, mob spawns now increase in difficulty for an individual player as that player travels away from the center of the map. Mobs can spawn with up to 5 stars, and distance from center determines the spawn chances for higher level mobs.
 ### _New Spawn Events_
 In order to replace the disabled base raids, I have implemented non-base-centric spawn events that may challenge the player but are primarily meant to make the world feel more alive. These spawn events are essentially vanilla raid mechanics put to a different kind of use. Here's some things to know:
-* A "..." and a red circle on the maps designates that a spawn event is ongoing.
+* A red circle on the map and a "..." message designate that a spawn event is ongoing.
 * Many spawn events will trigger without cooresponding mob spawns. These "false positive" events are normal as a balanced is achieved between loosely-conditioned spawn events and strictly-conditioned mob spawns.
 * The spawning of mobs during events is based upon numerous factors including: biome, nearby biome, time of day, weather, distance from center, noise created by the player, items carried by the player, and chance. As such, learning the specific triggers gives players some additional gameplay options. The spawn events themselves are also based on similar factors but largely fall outside of a player's control.
 * Spawn events are timed and do _not_ require the player to remain in the event area.
